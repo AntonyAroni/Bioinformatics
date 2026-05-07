@@ -1,0 +1,26 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de caché y compilación de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Carpetas de informes y documentos de texto/LaTeX
+informe/
+**/informe/
+*.md
+*.tex
+*.aux
+*.log
+*.out
+*.pdf
+
+# Archivos del sistema y de editores (opcional pero recomendado)
+.vscode/
+.idea/
+.DS_Store
